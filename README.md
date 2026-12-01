@@ -33,4 +33,4 @@ npm run preview
 - Replace `public/images/eswar-profile.jpg` to change the portrait.
 - Update social links, email and profile copy in `src/main.jsx`.
 - Project cards marked "DETAILS SOON" currently have no public repository/demo URL. Add a URL only after confirming the correct project repository.
-- The included resume is a DOCX attachment; replace it with a PDF when you have a final PDF version for a more convenient browser download.
+- The resume lives at `public/Eswar-Resume.docx`. To switch to a PDF, drop `Eswar-Resume.pdf` into `public/` and update `PROFILE.resume` in `src/main.jsx`.
