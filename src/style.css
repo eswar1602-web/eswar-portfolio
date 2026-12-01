@@ -72,7 +72,7 @@ h1, h2, h3, p { margin: 0; }
 
 .profile-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-top: -64px; padding-inline: 20px; position: relative; z-index: 2; }
 .avatar { position: relative; flex-shrink: 0; width: 128px; height: 128px; border-radius: 50%; overflow: hidden; border: 5px solid var(--bg); background: var(--surface-2); box-shadow: var(--shadow); }
-.avatar img { position: absolute; left: 50%; top: 0; width: 127%; max-width: none; height: auto; transform: translate(-50%, -23%); }
+.avatar img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 43%; transform: scale(1.22); transform-origin: 50% 46%; }
 .status { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 8px; padding: 6px 14px; border: 1px solid var(--border-strong); border-radius: 999px; background: var(--surface); font-size: 14px; font-weight: 600; white-space: nowrap; }
 .status i { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2); }
 

@@ -18,8 +18,6 @@ const PROFILE = {
   resume: '/Eswar-Resume.docx', // file lives in public/ so Vite ships it
 };
 
-const ROLES = ['AI/ML Engineer', 'Deep Learning Enthusiast', 'Problem Solver'];
-
 const projects = [
   {
     number: '01', name: 'GraphSentinel', category: 'AI and cybersecurity',
@@ -80,15 +78,9 @@ function SectionTitle({ icon: Icon, children, aside }) {
 }
 
 function RoleBox() {
-  const [i, setI] = useState(0);
-  useEffect(() => {
-    if (prefersReducedMotion()) return;
-    const t = setInterval(() => setI((n) => (n + 1) % ROLES.length), 2600);
-    return () => clearInterval(t);
-  }, []);
   return (
-    <span className="role-box" aria-live="polite">
-      <span key={i} className="role-word">{ROLES[i]}</span>
+    <span className="role-box">
+      <span>AI/ML Student</span>
       <i /><i /><i /><i />
     </span>
   );
