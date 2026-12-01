@@ -119,7 +119,7 @@ h1, h2, h3, p { margin: 0; }
 @keyframes scroll { to { transform: translateX(calc(-50% - 5px)); } }
 .chip { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); color: var(--muted); font-size: 14px; font-weight: 500; white-space: nowrap; }
 .chip i { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
-.skill-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 22px; }
+.skill-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 22px; }
 .skill-card { padding: 18px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
 .skill-card h3 { font-size: 15px; font-weight: 600; }
 .skill-card ul, .tags { list-style: none; margin: 12px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }

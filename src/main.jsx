@@ -46,10 +46,9 @@ const projects = [
 ];
 
 const skills = [
-  { title: 'Programming', items: ['Python', 'Java', 'C'] },
+  { title: 'Languages and core CS', items: ['Python', 'Java', 'C', 'Data Structures & Algorithms', 'OOP', 'DBMS'] },
   { title: 'AI and machine learning', items: ['Machine Learning', 'Deep Learning', 'Computer Vision', 'Artificial Neural Networks', 'Data Analytics'] },
-  { title: 'Libraries and frameworks', items: ['NumPy', 'Pandas', 'Scikit-learn', 'PyTorch', 'TensorFlow / Keras', 'OpenCV'] },
-  { title: 'Core CS and tools', items: ['Data Structures & Algorithms', 'OOP', 'DBMS', 'Git', 'GitHub', 'VS Code'] },
+  { title: 'Libraries and tools', items: ['NumPy', 'Pandas', 'Scikit-learn', 'PyTorch', 'TensorFlow / Keras', 'OpenCV', 'Git', 'GitHub', 'VS Code'] },
 ];
 const ALL_SKILLS = skills.flatMap((s) => s.items);
 
