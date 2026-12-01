@@ -78,15 +78,6 @@ function SectionTitle({ icon: Icon, children, aside }) {
   );
 }
 
-function RoleBox() {
-  return (
-    <span className="role-box">
-      <span>AI/ML Student</span>
-      <i /><i /><i /><i />
-    </span>
-  );
-}
-
 function Banner() {
   const nodes = [[60,150],[150,70],[250,120],[360,55],[200,185],[320,170],[450,110],[540,60],[600,160],[470,30]];
   const edges = [[0,1],[1,2],[2,3],[1,4],[4,5],[2,5],[3,6],[5,6],[6,7],[6,8],[8,9],[5,9],[7,8],[0,4]];
@@ -161,7 +152,7 @@ function Profile() {
         <span className="status"><i aria-hidden="true" />Open to internships</span>
       </div>
       <h1 className="name">{PROFILE.name}</h1>
-      <p className="role">I’m a <RoleBox /> <span className="amp">&amp;</span> Software Developer</p>
+      <p className="role"><span className="role-main">AI/ML Student</span><span className="role-sep" aria-hidden="true" />Software Developer</p>
       <p className="bio">Third-year B.Tech CSE (AI &amp; ML) student at {PROFILE.university}. I like understanding how things work, then finding ways to make them work better.</p>
       <div className="socials">
         <a href={PROFILE.github} target="_blank" rel="noreferrer" aria-label="GitHub" data-tip="GitHub"><Github size={20} /></a>

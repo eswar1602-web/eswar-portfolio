@@ -78,13 +78,8 @@ h1, h2, h3, p { margin: 0; }
 
 .name { margin-top: 20px; font-family: var(--font-serif); font-style: italic; font-weight: 400; font-size: clamp(40px, 7vw, 52px); line-height: 1.05; letter-spacing: -0.01em; }
 .role { margin-top: 12px; font-size: clamp(18px, 3vw, 22px); font-weight: 500; color: var(--muted); line-height: 1.7; }
-.amp { color: var(--faint); }
-.role-box { position: relative; display: inline-block; margin-inline: 4px; padding: 0 10px; border: 1.5px solid var(--select); color: var(--text); white-space: nowrap; }
-.role-box > i { position: absolute; width: 7px; height: 7px; background: var(--bg); border: 1.5px solid var(--select); }
-.role-box > i:nth-of-type(1) { top: -4px; left: -4px; } .role-box > i:nth-of-type(2) { top: -4px; right: -4px; }
-.role-box > i:nth-of-type(3) { bottom: -4px; left: -4px; } .role-box > i:nth-of-type(4) { bottom: -4px; right: -4px; }
-.role-word { display: inline-block; animation: role-in 0.5s var(--ease); }
-@keyframes role-in { from { opacity: 0; transform: translateY(8px); filter: blur(4px); } }
+.role-main { color: var(--text); }
+.role-sep { display: inline-block; width: 22px; height: 2px; margin: 0 14px; vertical-align: middle; background: var(--accent); border-radius: 2px; }
 .bio { margin-top: 10px; max-width: 60ch; color: var(--text); opacity: 0.88; }
 
 .socials { display: flex; gap: 6px; margin-top: 20px; }
