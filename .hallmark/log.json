@@ -1,0 +1,29 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "shape": "kept sequence",
+  "theme": "studio",
+  "axes": "light/roman-serif/warm",
+  "hero": "Stage",
+  "nav": "edge-aligned",
+  "footer": "colophon on ink close",
+  "imagery": "photographs 1 (user portrait)",
+  "photos": [],
+  "entry": "none",
+  "fingerprint": "Hanging|Asymmetric spans|Hairline|Solid|Tightly cropped to the grid|Fade-up stagger",
+  "sections": [
+   "Stage hero",
+   "Statement",
+   "Grid",
+   "Index",
+   "Rows",
+   "Band close"
+  ],
+  "signature": "crop-marked portrait proof beside a serif head",
+  "waived": [],
+  "prompt": "student AI/ML portfolio for recruiters, classic and decent",
+  "date": "2026-12-01"
+ }
+]
