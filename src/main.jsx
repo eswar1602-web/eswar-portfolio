@@ -152,7 +152,7 @@ function Profile() {
         <span className="status"><i aria-hidden="true" />Open to internships</span>
       </div>
       <h1 className="name">{PROFILE.name}</h1>
-      <p className="role"><span className="role-main">AI/ML Student</span><span className="role-sep" aria-hidden="true" />Software Developer</p>
+      <p className="role"><span className="role-sep" aria-hidden="true" />AI/ML Student</p>
       <p className="bio">Third-year B.Tech CSE (AI &amp; ML) student at {PROFILE.university}. I like understanding how things work, then finding ways to make them work better.</p>
       <div className="socials">
         <a href={PROFILE.github} target="_blank" rel="noreferrer" aria-label="GitHub" data-tip="GitHub"><Github size={20} /></a>

@@ -77,9 +77,8 @@ h1, h2, h3, p { margin: 0; }
 .status i { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2); }
 
 .name { margin-top: 20px; font-family: var(--font-serif); font-style: italic; font-weight: 400; font-size: clamp(40px, 7vw, 52px); line-height: 1.05; letter-spacing: -0.01em; }
-.role { margin-top: 12px; font-size: clamp(18px, 3vw, 22px); font-weight: 500; color: var(--muted); line-height: 1.7; }
-.role-main { color: var(--text); }
-.role-sep { display: inline-block; width: 22px; height: 2px; margin: 0 14px; vertical-align: middle; background: var(--accent); border-radius: 2px; }
+.role { margin-top: 12px; font-size: clamp(18px, 3vw, 22px); font-weight: 500; color: var(--text); line-height: 1.7; }
+.role-sep { display: inline-block; width: 22px; height: 2px; margin-right: 12px; vertical-align: middle; background: var(--accent); border-radius: 2px; }
 .bio { margin-top: 10px; max-width: 60ch; color: var(--text); opacity: 0.88; }
 
 .socials { display: flex; gap: 6px; margin-top: 20px; }
