@@ -23,7 +23,7 @@ const projects = [
     number: '01', name: 'GraphSentinel', category: 'AI and cybersecurity',
     description: 'A graph-based network threat detection project exploring how device relationships and communication patterns can help identify suspicious activity.',
     stack: ['Python', 'PyTorch Geometric', 'GraphSAGE', 'Network Security'],
-    href: '', status: 'Details coming soon', visual: 'graph'
+    href: 'https://github.com/eswar1602-web/GraphSentinel', status: 'Source repository', visual: 'graph'
   },
   {
     number: '02', name: 'Seekora', category: 'NLP and semantic search',
@@ -57,6 +57,7 @@ const journey = [
   { date: 'Jun 2026 to Jul 2026', type: 'Internship', title: 'Data Science Virtual Internship', org: 'Decode Labs', detail: 'A virtual internship programme in the data science domain.', icon: Briefcase },
   { date: PROFILE.period, type: 'Education', title: PROFILE.university, org: PROFILE.degree, detail: 'Faridabad, Haryana, India', icon: GraduationCap },
   { date: 'Jul 2022 to May 2024', type: 'Senior secondary', title: 'Tirumala Junior College', org: 'Class XII, 95.8%', detail: 'Bhimavaram, Andhra Pradesh', icon: GraduationCap },
+  { date: '2022', type: 'Secondary', title: 'Roots School', org: 'Class X, 91.5% (549/600)', detail: 'Tanuku, Andhra Pradesh', icon: GraduationCap },
 ];
 
 const DOCK = [
