@@ -32,10 +32,10 @@ const projects = [
     href: 'https://github.com/diveshreddy-ece/Seekora', status: 'Source repository', visual: 'seekora'
   },
   {
-    number: '03', name: 'Building Damage Classifier', category: 'Deep learning and computer vision',
-    description: 'A deep learning image-classification model using PyTorch and ResNet to classify building damage severity and support post-disaster assessment.',
-    stack: ['Python', 'PyTorch', 'ResNet', 'Image Classification'],
-    href: '', status: 'Details coming soon', visual: 'building'
+    number: '03', name: 'QuakeSight', category: 'Deep learning and computer vision',
+    description: 'A ResNet-18 classifier that sorts post-earthquake overhead photos of buildings into damaged and undamaged, with Grad-CAM heatmaps showing which regions drove each prediction. Served through a Flask API and a React upload app.',
+    stack: ['Python', 'PyTorch', 'ResNet-18', 'Grad-CAM', 'Flask', 'React'],
+    href: 'https://github.com/eswar1602-web/Quakesight', status: 'Source repository', visual: 'building'
   },
   {
     number: '04', name: 'Customer Segmentation and LTV', category: 'Machine learning and analytics',
@@ -127,7 +127,7 @@ function ProjectVisual({ type }) {
   if (type === 'building') return (
     <div className="visual visual-building" aria-hidden="true">
       <div className="skyline"><i className="t1" /><i className="t2" /><i className="t3" /><i className="t4" /></div>
-      <div className="scan-box"><span>Damage: moderate</span></div>
+      <div className="scan-box"><span>Damaged building</span></div>
     </div>
   );
   return (
