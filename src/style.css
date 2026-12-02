@@ -50,14 +50,14 @@ img { display: block; max-width: 100%; }
 h1, h2, h3, p { margin: 0; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
 ::selection { background: var(--accent-soft); }
-.wrap { width: 100%; max-width: 760px; margin-inline: auto; padding-inline: 20px; }
+.wrap { width: 100%; max-width: 1120px; margin-inline: auto; padding-inline: clamp(20px, 4vw, 40px); }
 .skip { position: absolute; left: 16px; top: -60px; z-index: 100; padding: 8px 14px; background: var(--text); color: var(--bg); border-radius: 8px; }
 .skip:focus-visible { top: 16px; }
 .monogram { position: fixed; top: 22px; left: 24px; z-index: 40; font-family: var(--font-serif); font-style: italic; font-size: 22px; letter-spacing: 0.02em; color: var(--text); }
 
 /* ---------- profile / hero ---------- */
 .profile { padding-top: 40px; }
-.banner { position: relative; height: 230px; border-radius: 18px; overflow: hidden; background:
+.banner { position: relative; height: clamp(230px, 24vw, 300px); border-radius: 18px; overflow: hidden; background:
     radial-gradient(60% 90% at 78% 30%, rgba(249, 115, 22, 0.55), transparent 70%),
     radial-gradient(50% 80% at 20% 90%, rgba(244, 63, 94, 0.35), transparent 70%),
     linear-gradient(135deg, #1a0d06 0%, #120a14 55%, #0b0b10 100%);
@@ -106,7 +106,7 @@ h1, h2, h3, p { margin: 0; }
 .js [data-reveal].is-in { opacity: 1; transform: none; }
 
 /* about */
-.prose { display: grid; gap: 14px; color: var(--muted); }
+.prose { display: grid; gap: 14px; max-width: 72ch; color: var(--muted); }
 .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 24px 0 0; }
 .facts > div { padding: 14px 16px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
 .facts dt { font-size: 13px; color: var(--faint); }
@@ -140,7 +140,7 @@ h1, h2, h3, p { margin: 0; }
 .soon { color: var(--faint); }
 
 /* project illustrations */
-.visual { position: relative; height: 180px; display: flex; align-items: center; justify-content: center; overflow: hidden; border-bottom: 1px solid var(--border); }
+.visual { position: relative; height: 210px; display: flex; align-items: center; justify-content: center; overflow: hidden; border-bottom: 1px solid var(--border); }
 .visual-graph { background-color: #0f1216; background-image: linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px); background-size: 22px 22px; }
 .visual-graph svg { width: 92%; height: 86%; }
 .edges path { stroke: #9aa4b2; stroke-width: 1.4; fill: none; opacity: 0.5; }
